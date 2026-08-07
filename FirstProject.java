@@ -5,5 +5,6 @@ public class FirstProject {
         System.out.println("Bangladesh University of Business and Technology");
         System.out.println("Computer Science and Engineering");
         System.out.println("Dhaka, Bangladesh");
+        System.out.println("InShaAllah");
     }
 }
