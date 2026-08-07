@@ -7,5 +7,8 @@ public class FirstProject {
         System.out.println("Dhaka, Bangladesh");
         System.out.println("InShaAllah");
         System.out.println("My name is TazMohammadShahariar");
+        for(int i= 0; i< 10; i++){
+            System.out.println(i+"\n");
+        }
     }
 }
